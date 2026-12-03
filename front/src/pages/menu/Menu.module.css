@@ -1,0 +1,44 @@
+.menu {
+  background: #fff8f0;
+  padding: 2rem 0 4rem;
+}
+.menu h1 {
+  text-align: center;
+  font-size: 2.75rem;
+  margin-bottom: 2rem;
+  color: #333;
+}
+.body {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 2rem;
+  width: 90%;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+@media (max-width: 768px) {
+  .body {
+    grid-template-columns: 1fr;
+  }
+}
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.sectionTitle {
+  text-align: center;
+  font-size: 2.25rem;
+  color: #ff8a00;
+  margin-bottom: 1.5rem;
+}
+
+:global(body.dark-mode) :local(.menu) {
+  background: #121212;
+}
+:global(body.dark-mode) :local(.menu h1) {
+  color: #e0e0e0;
+}
+:global(body.dark-mode) :local(.sectionTitle) {
+  color: #ff8a00;
+}

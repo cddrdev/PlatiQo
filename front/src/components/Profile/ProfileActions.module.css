@@ -1,0 +1,12 @@
+.actionsContainer {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.actions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}

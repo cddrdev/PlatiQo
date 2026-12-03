@@ -1,0 +1,40 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Dependencias
+node_modules/
+venv/
+model/
+
+# Build / bundler
+dist/
+dist-ssr/
+build/
+
+# Variables de entorno
+.env
+.env.*.local
+
+# Carpeta de uploads (fotos de perfil)
+back/uploads/
+back/uploads-platos/
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Otros
+*.local
+*.gguf

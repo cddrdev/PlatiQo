@@ -1,0 +1,44 @@
+.pointsContainer {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.pointsCard {
+  background: linear-gradient(135deg, #ff8a00, #ff69b4);
+  color: white;
+  padding: 1.5rem;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  min-width: 200px;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.pointsIcon {
+  font-size: 2rem;
+  opacity: 0.8;
+}
+
+.pointsContent {
+  flex: 1;
+}
+
+.pointsLabel {
+  font-size: 1rem;
+  margin: 0 0 0.5rem 0;
+  opacity: 0.9;
+  font-weight: 500;
+}
+
+.pointsNumber {
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+:global(body.dark-mode) .pointsCard {
+  background: linear-gradient(135deg, #333, #555);
+}

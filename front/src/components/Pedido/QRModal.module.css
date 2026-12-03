@@ -1,0 +1,111 @@
+.backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+  opacity: 0;
+}
+.backdropEnter {
+  animation: fadeInBackdrop 250ms ease-out forwards;
+}
+@keyframes fadeInBackdrop {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+.modal {
+  position: relative;
+  z-index: 2001;
+  width: 90%;
+  max-width: 380px;
+  background: var(--modal-bg, #fff);
+  border-radius: 1.25rem;
+  overflow: hidden;
+  transform: scale(0.8);
+  opacity: 0;
+}
+.modalEnter {
+  animation: popInModal 300ms ease-out forwards;
+}
+@keyframes popInModal {
+  from { transform: scale(0.8); opacity: 0; }
+  to   { transform: scale(1);   opacity: 1; }
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid #ececec;
+}
+.title {
+  margin: 0;
+  font-size: 1.25rem;
+  color: #333;
+}
+.closeBtn {
+  background: none;
+  border: none;
+  font-size: 1.4rem;
+  color: #888;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+.closeBtn:hover { color: #333; }
+
+.content {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+.qrImage {
+  width: 200px;
+  height: 200px;
+  object-fit: contain;
+  border: 4px solid #ff8a00;
+  border-radius: 0.5rem;
+}
+.downloadBtn {
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  border: none;
+  border-radius: 2rem;
+  background: linear-gradient(45deg, #ff8a00, #ff69b4);
+  color: #fff;
+  cursor: pointer;
+  transition: filter 0.3s, transform 0.2s;
+}
+.downloadBtn:hover {
+  filter: brightness(0.9);
+  transform: translateY(-1px);
+}
+
+:global(body.dark-mode) :local(.modal) {
+  --modal-bg: #1e1e1e;
+}
+:global(body.dark-mode) :local(.header) {
+  border-bottom-color: #444;
+}
+:global(body.dark-mode) :local(.title),
+:global(body.dark-mode) :local(.closeBtn) {
+  color: #ddd;
+}
+:global(body.dark-mode) :local(.closeBtn):hover {
+  color: #fff;
+}
+:global(body.dark-mode) :local(.downloadBtn) {
+  background: linear-gradient(45deg, #6c42f5, #ff69b4);
+}
+:global(body.dark-mode) :local(.downloadBtn):hover {
+  filter: brightness(1.1);
+}
+
+:global(body.dark-mode) :local(.qrImage) {
+  border-color: #6c42f5;
+}

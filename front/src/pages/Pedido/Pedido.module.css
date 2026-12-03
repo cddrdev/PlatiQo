@@ -1,0 +1,130 @@
+.page {
+  background: #fff8f0;
+  padding: 2rem 1rem;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+:global(body.dark-mode) .page {
+  background: #121212;
+}
+
+.title {
+  text-align: center;
+  font-size: 2.25rem;
+  color: #ff8a00;
+  margin-bottom: 1.5rem;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  background: #fff;
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  margin-top: 2rem;
+}
+:global(body.dark-mode) .summary {
+  background: #232323;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+.total {
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.placeOrderBtn {
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 9999px;
+  background: linear-gradient(45deg, #ff8a00, #ff69b4);
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.3s, filter 0.3s;
+}
+.placeOrderBtn:hover {
+  filter: brightness(0.8);
+}
+:global(body.dark-mode) .placeOrderBtn {
+  background: linear-gradient(45deg, #6c42f5, #ff69b4);
+}
+:global(body.dark-mode) .placeOrderBtn:hover {
+  filter: brightness(0.8);
+}
+
+.empty {
+  text-align: center;
+  color: #666;
+  padding: 2rem 0;
+}
+:global(body.dark-mode) .empty {
+  color: #ccc;
+}
+
+.modalButtons {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.localPayBtn {
+  padding: 0.75rem;
+  font-size: 1rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 100%;
+  background: linear-gradient(45deg, #ff8a00, #ff69b4);
+  color: #fff;
+  transition: background 0.2s;
+}
+
+.localPayBtn:hover {
+  background: linear-gradient(45deg, #a85a00, #a14372);
+}
+
+.onlinePayBtn {
+  padding: 0.75rem;
+  font-size: 1rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 100%;
+  background: #333;
+  color: #fff;
+  transition: background 0.2s;
+}
+
+.onlinePayBtn:hover {
+  background: #111;
+}
+
+:global(body.dark-mode) .localPayBtn {
+  background: linear-gradient(90deg, #6c42f5, #ff69b4);
+}
+
+:global(body.dark-mode) .localPayBtn:hover {
+  background: linear-gradient(90deg, #4524af, #8b3a63);
+}
+
+:global(body.dark-mode) .onlinePayBtn {
+  background: #555;
+}
+
+:global(body.dark-mode) .onlinePayBtn:hover {
+  background: #333;
+}

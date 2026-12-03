@@ -1,0 +1,164 @@
+:global(:root) {
+  --primary-color: #ff8a00;
+  --secondary-color: #6c42f5;
+  --text-light: #e0e0e0;
+  --bg-light: #ffffff;
+  --bg-dark: #121212;
+  --card-bg: #fff;
+  --card-dark: #2a2a2a;
+  --border: #cccccc;
+  --border-dark: #444444;
+}
+
+.page {
+  background: var(--bg-light);
+  color: #333333;
+  min-height: calc(100vh - 200px);
+  display: flex;
+  flex-direction: column;
+}
+
+:global(body.dark-mode) .page {
+  background: var(--bg-dark);
+  color: var(--text-light);
+}
+
+.main {
+  flex: 1;
+  padding: 2rem 1rem;
+  width: 80%;
+  margin: 0 auto;
+}
+
+.title {
+  font-size: 2rem;
+  color: var(--primary-color);
+  text-align: center;
+  margin-bottom: 2rem;
+  transition: background-clip 0.3s, color 0.3s;
+}
+
+:global(body.dark-mode) .title {
+  background: linear-gradient(45deg, var(--secondary-color), #ff69b4);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.orderList {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.orderCard {
+  background: var(--card-bg);
+  border: 1px solid transparent;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  padding: 1.2rem;
+  display: flex;
+  flex-direction: column;
+  transition: box-shadow 0.3s ease, transform 0.3s ease, background-color 0.3s;
+}
+
+.orderCard:hover {
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+  transform: translateY(-5px);
+}
+
+:global(body.dark-mode) .orderCard {
+  background: var(--card-dark);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  border: 1px solid var(--border-dark);
+}
+
+.orderHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.orderHeader h2 {
+  font-size: 1.2rem;
+  margin: 0;
+}
+
+.orderHeader time {
+  font-size: 0.9rem;
+  color: #777777;
+}
+
+:global(body.dark-mode) .orderHeader time {
+  color: #aaa;
+}
+
+.itemList {
+  flex: 1;
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1rem;
+}
+
+.item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+  font-size: 0.95rem;
+  color: #555555;
+}
+
+:global(body.dark-mode) .item {
+  color: #ccc;
+}
+
+.markButton {
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  background: linear-gradient(45deg, var(--primary-color), #ff69b4);
+  color: #ffffff;
+  border: none;
+  border-radius: 9999px;
+  cursor: pointer;
+  align-self: center;
+  transition: filter 0.3s ease;
+}
+
+.cancelButton {
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  background: red;
+  color: #ffffff;
+  border: none;
+  border-radius: 9999px;
+  cursor: pointer;
+  align-self: center;
+  transition: filter 0.3s ease;
+}
+
+.markButton .cancelButton:hover {
+  filter: brightness(0.8);
+}
+
+:global(body.dark-mode) .markButton {
+  background: linear-gradient(45deg, var(--secondary-color), #ff69b4);
+  color: #121212;
+}
+
+:global(body.dark-mode) .markButton .cancelButton:hover {
+  filter: brightness(1.1);
+}
+
+.empty {
+  text-align: center;
+  padding: 2rem;
+  color: #777777;
+  transition: color 0.3s ease;
+}
+
+:global(body.dark-mode) .empty {
+  color: #999999;
+}

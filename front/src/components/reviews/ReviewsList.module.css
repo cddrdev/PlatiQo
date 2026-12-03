@@ -1,0 +1,183 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  padding: 2rem 1rem;
+  margin: 0 auto;
+  max-width: 1200px;
+}
+
+@media (max-width: 800px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.reviewButton {
+  display: block;
+  margin: 1rem auto 2rem;
+  padding: 0.75rem 1.5rem;
+  background: linear-gradient(90deg, #ff8a00, #ff69b4);
+  color: #fff;
+  border: none;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s ease-in-out, transform 0.2s ease;
+}
+
+.reviewButton:hover {
+  transform: translateY(-2px);
+}
+
+.average {
+  text-align: center;
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+.averageStar {
+  font-size: 2rem;
+  display: inline-block;
+  background: linear-gradient(90deg, #ff8a00, #ff69b4);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+.message,
+.error,
+.loginPrompt {
+  text-align: center;
+  margin: 2rem 0;
+}
+
+.message {
+  color: #555;
+}
+
+.error {
+  color: #d9534f;
+}
+
+.loginPrompt {
+  color: #666;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  margin: 2rem 0;
+}
+
+.pagination button {
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  border: none;
+  cursor: pointer;
+  background: linear-gradient(90deg, #ff8a00, #ff69b4);
+  color: #fff;
+  transition: background 0.2s ease-in-out, transform 0.2s ease;
+}
+
+.pagination button:hover {
+  transform: translateY(-2px);
+}
+
+.pagination button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.pagination span {
+  font-size: 1rem;
+  color: #333;
+}
+
+:global(body.dark-mode) .reviewButton {
+  background: linear-gradient(90deg, #6c42f5, #ff69b4);
+}
+
+:global(body.dark-mode) .average {
+  color: #eee;
+}
+
+:global(body.dark-mode) .averageStar {
+  background: linear-gradient(90deg, #6c42f5, #ff69b4);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+:global(body.dark-mode) .message,
+:global(body.dark-mode) .loginPrompt {
+  color: #ccc;
+}
+
+:global(body.dark-mode) .error {
+  color: #ff6b81;
+}
+
+:global(body.dark-mode) .pagination button {
+  background: linear-gradient(90deg, #6c42f5, #ff69b4);
+}
+
+:global(body.dark-mode) .pagination span {
+  color: #eee;
+}
+
+.filter {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.filter button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1.5rem;
+  color: #888;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.filter button:hover {
+  transform: translateY(-2px);
+  color: #555;
+}
+
+.filter button.activeFilter {
+  background: linear-gradient(90deg, #ff8a00, #ff69b4);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+:global(body.dark-mode) .filter button {
+  color: #aaa;
+}
+
+:global(body.dark-mode) .filter button:hover {
+  color: #ccc;
+}
+
+:global(body.dark-mode) .filter button.activeFilter {
+  background: linear-gradient(90deg, #6c42f5, #ff69b4);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}

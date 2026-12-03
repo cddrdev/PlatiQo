@@ -1,0 +1,102 @@
+.pageWrapper {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.profileSection {
+  flex: 1;
+  padding: 2rem 1rem;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.5s ease-in-out, transform 0.5s ease-in-out;
+}
+
+.profileSection.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.loadingContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 50vh;
+  gap: 1rem;
+}
+
+@media (max-width: 768px) {
+  .profileSection {
+    padding: 1rem 0.5rem;
+  }
+
+  .card {
+    padding: 1.5rem;
+  }
+
+  .avatarWrapper {
+    width: 100px;
+    height: 100px;
+  }
+
+  .userName {
+    font-size: 1.5rem;
+  }
+
+  .pointsCard {
+    min-width: auto;
+    width: 100%;
+    max-width: 300px;
+  }
+
+  .actions {
+    width: 100%;
+  }
+
+  .button {
+    flex: 1;
+    min-width: 120px;
+  }
+
+  .formActions {
+    flex-direction: column;
+  }
+
+  .form {
+    padding: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .profileSection {
+    padding: 1rem 0.25rem;
+  }
+
+  .card {
+    padding: 1rem;
+  }
+
+  .avatarWrapper {
+    width: 80px;
+    height: 80px;
+  }
+
+  .userName {
+    font-size: 1.3rem;
+  }
+
+  .pointsCard {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .pointsNumber {
+    font-size: 1.8rem;
+  }
+}

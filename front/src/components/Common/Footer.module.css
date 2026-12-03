@@ -1,0 +1,75 @@
+.footer {
+  background: linear-gradient(90deg, #ff8a00, #ff69b4);
+  color: #fff;
+  padding: 40px 20px;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.contact {
+  flex: 1;
+}
+.contact h3 {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+  color: #fff;
+}
+.contact p {
+  font-size: 1rem;
+  margin-bottom: 6px;
+  color: inherit;
+}
+.contact a {
+  color: inherit;
+  text-decoration: none;
+}
+.contact a:hover {
+  text-decoration: underline;
+  color: #fff;
+}
+
+.social {
+  flex: 1;
+  text-align: right;
+}
+.social h3 {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+  color: #fff;
+}
+.socialLinks {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+.socialLinks a {
+  margin-left: 8px;
+  font-size: 2rem;
+  color: #fff;
+  transition: color 0.3s ease, transform 0.3s ease;
+  padding-right: 0.5rem;
+}
+.socialLinks a:hover {
+  color: #d8d8d8;
+  transform: scale(1.2);
+}
+
+.bottom {
+  text-align: center;
+  padding-top: 10px;
+  font-size: 0.9rem;
+}

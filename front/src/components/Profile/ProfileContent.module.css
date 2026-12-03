@@ -1,0 +1,18 @@
+.profileView {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  align-items: center;
+}
+
+.editMode {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.editMode h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #ff8a00;
+  font-size: 1.8rem;
+}

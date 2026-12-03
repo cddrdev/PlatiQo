@@ -1,0 +1,299 @@
+.reviews {
+  padding: 4rem 2rem;
+  background: #fdfdfd;
+}
+
+:global(body.dark-mode) .reviews {
+  background: #1e1e1e;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.title {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+  text-align: center;
+  color: #333;
+  transition: color 0.3s ease-in-out;
+}
+
+:global(body.dark-mode) .title {
+  color: #eee;
+}
+
+.reviewButton {
+  display: block;
+  margin: 1rem auto 2rem;
+  padding: 0.75rem 1.5rem;
+  background: linear-gradient(90deg, #ff8a00, #ff69b4);
+  color: #fff;
+  border: none;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s ease-in-out, transform 0.2s ease;
+}
+
+.reviewButton:hover {
+  transform: translateY(-2px);
+}
+
+:global(body.dark-mode) .reviewButton {
+  background: linear-gradient(90deg, #6c42f5, #ff69b4);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+.card {
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+  transition: background 0.3s, box-shadow 0.3s, transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+:global(body.dark-mode) .card {
+  background: #2a2a2a;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+}
+
+.text {
+  font-size: 1rem;
+  margin-bottom: 0.75rem;
+  color: #555;
+  transition: color 0.3s;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  word-break: break-all;
+}
+
+:global(body.dark-mode) .text {
+  color: #ccc;
+}
+
+.author {
+  display: block;
+  font-size: 0.875rem;
+  margin-bottom: 0.5rem;
+  color: #888;
+  transition: color 0.3s;
+}
+
+:global(body.dark-mode) .author {
+  color: #aaa;
+}
+
+.stars {
+  cursor: pointer;
+  margin: 0 0.25rem;
+  font-size: 2rem;
+  display: inline-block;
+  transition: color 0.1s ease-in-out;
+  background: linear-gradient(45deg, #ff8a00, #ff69b4);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+:global(body.dark-mode) .stars {
+  background: linear-gradient(45deg, #6c42f5, #ff69b4);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.star.filled {
+  background: linear-gradient(180deg, #ff8a00, #ff69b4);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+:global(body.dark-mode) .star.filled {
+  background: linear-gradient(45deg, #6c42f5, #ff69b4);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.loginPrompt {
+  text-align: center;
+  margin-top: 2rem;
+  color: #666;
+  transition: color 0.3s;
+}
+
+:global(body.dark-mode) .loginPrompt {
+  color: #999;
+}
+
+.error {
+  text-align: center;
+  color: #d9534f;
+}
+
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.6);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease-in-out, visibility 0.3s ease-in-out;
+  z-index: 1000;
+}
+
+.modalOverlay.show {
+  opacity: 1;
+  visibility: visible;
+}
+
+.modal {
+  background: #fff;
+  border-radius: 1.5rem;
+  padding: 2rem;
+  width: 90%;
+  max-width: 500px;
+  position: relative;
+  margin: auto;
+  transform: scale(0.8);
+  opacity: 0;
+  transition: transform 0.3s ease-in-out, opacity 0.3s ease-in-out,
+    background 0.3s;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.modal.show {
+  transform: scale(1);
+  opacity: 1;
+}
+
+:global(body.dark-mode) .modal {
+  background: #2a2a2a;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.6);
+}
+
+.modalClose {
+  position: absolute;
+  top: 0.75rem;
+  right: 1rem;
+  background: transparent;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: #555;
+  transition: color 0.3s;
+}
+
+:global(body.dark-mode) .modalClose {
+  color: #ccc;
+}
+
+.modalTitle {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  text-align: center;
+  color: #333;
+  transition: color 0.3s;
+}
+
+:global(body.dark-mode) .modalTitle {
+  color: #eee;
+}
+
+.modalStars {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.star {
+  cursor: pointer;
+  color: #ccc;
+  margin: 0 0.25rem;
+  transition: color 0.1s ease-in-out;
+}
+
+.modalTextarea {
+  width: 100%;
+  padding: 0.75rem;
+  font-size: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 0.5rem;
+  resize: vertical;
+  margin-bottom: 1rem;
+  background: #fff;
+  color: #333;
+  transition: background 0.3s, color 0.3s, border-color 0.3s;
+}
+
+:global(body.dark-mode) .modalTextarea {
+  background: #3a3a3a;
+  color: #eee;
+  border-color: #555;
+}
+
+.modalActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+}
+
+.modalCancel,
+.modalSubmit {
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  border-radius: 0.5rem;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+.modalCancel {
+  background: #ccc;
+  color: #333;
+}
+
+.modalCancel:hover {
+  background: #bbb;
+}
+
+:global(body.dark-mode) .modalCancel {
+  background: #555;
+  color: #eee;
+}
+
+.modalSubmit {
+  background: #28a745;
+  color: #fff;
+}
+
+.modalSubmit:hover {
+  background: #218838;
+}
+
+:global(body.dark-mode) .modalSubmit {
+  background: #388e3c;
+}
+
+.moreWrapper {
+  text-align: center;
+  margin-top: 2rem;
+}

@@ -1,0 +1,148 @@
+.nav {
+  position: sticky;
+  top: 100px;
+  padding: 1rem 0;
+  background: transparent;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  z-index: 10;
+  height:  500px;
+  overflow-y: auto;
+}
+
+.nav::-webkit-scrollbar {
+  display: none;
+}
+
+.nav.scrolled {
+  background: var(--bg-nav, rgba(255,255,255,0.9));
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+}
+
+.list li {
+  list-style: none;
+}
+
+.list li button {
+  display: block;
+  width: 100%;
+  padding: 0.65rem 1.2rem;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--color-primary, #ff8a00);
+  background: var(--btn-bg, #fff);
+  border: 2px solid var(--color-primary, #ff8a00);
+  border-radius: 50px;
+  cursor: pointer;
+  text-align: center;
+  transition: 
+    background 0.3s ease, 
+    color 0.3s ease, 
+    transform 0.2s ease, 
+    box-shadow 0.3s ease;
+}
+
+.list li button:hover {
+  background: var(--color-primary, #ff8a00);
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.list li button.active {
+  background: linear-gradient(135deg, #ff8a00, #ff69b4);
+  color: #fff;
+  border-color: transparent;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+
+:global(body.dark-mode) :local(.list li button) {
+  --btn-bg: #2a2a2a;
+  --color-primary: #e0e0e0;
+  border: none;
+}
+
+:global(body.dark-mode) :local(.list li button:hover) {
+  background: #444;
+  color: #fff;
+}
+
+:global(body.dark-mode) :local(.list li button.active) {
+  background: linear-gradient(135deg, #555, #333);
+  color: #fff;
+  border: 2px solid var(--color-primary, #fff);
+}
+
+/* CategoryNav.module.css - Reglas @media responsive */
+
+/* Tablet landscape */
+@media (max-width: 1024px) {
+  .nav {
+    top: 80px;
+    height: 400px;
+    padding: 0.75rem 0;
+  }
+  
+  .list {
+    gap: 0.5rem;
+  }
+  
+  .list li button {
+    padding: 0.5rem 1rem;
+    font-size: 0.9rem;
+  }
+}
+
+/* Tablet portrait */
+@media (max-width: 768px) {
+  .nav {
+    position: static;
+    height: auto;
+    padding: 1rem;
+    background: var(--bg-nav, rgba(255,255,255,0.95));
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    border-radius: 15px;
+    margin-bottom: 1.5rem;
+  }
+  
+  .list {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem;
+  }
+  
+  .list li {
+    flex: 0 0 auto;
+  }
+  
+  .list li button {
+    padding: 0.5rem 0.8rem;
+    font-size: 0.85rem;
+    min-width: auto;
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 480px) {
+  .nav {
+    padding: 0.75rem;
+    margin-bottom: 1rem;
+  }
+  
+  .list {
+    gap: 0.4rem;
+  }
+  
+  .list li button {
+    padding: 0.4rem 0.7rem;
+    font-size: 0.8rem;
+  }
+}

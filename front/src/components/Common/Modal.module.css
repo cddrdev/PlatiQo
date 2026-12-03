@@ -1,0 +1,114 @@
+.backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  opacity: 0;
+}
+.backdropEnter {
+  animation: fadeBackdropIn 200ms ease-out forwards;
+}
+.backdropExit {
+  animation: fadeBackdropOut 200ms ease-in forwards;
+}
+
+@keyframes fadeBackdropIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes fadeBackdropOut {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+.modal {
+  background: var(--modal-bg, #fff);
+  border-radius: 1rem;
+  width: 90%;
+  max-width: 480px;
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  transform: translateY(-20px);
+  opacity: 0;
+  z-index: 1001;
+}
+.modalEnter {
+  animation: slideInModal 250ms ease-out forwards;
+}
+.modalExit {
+  animation: slideOutModal 250ms ease-in forwards;
+}
+
+@keyframes slideInModal {
+  from {
+    transform: translateY(-20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+@keyframes slideOutModal {
+  from {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  to {
+    transform: translateY(-20px);
+    opacity: 0;
+  }
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid #ececec;
+}
+.title {
+  margin: 0;
+  font-size: 1.25rem;
+  color: #333;
+}
+.closeBtn {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  color: #666;
+  cursor: pointer;
+  transition: color 150ms ease-out;
+}
+.closeBtn:hover {
+  color: #333;
+}
+
+.body {
+  padding: 1.5rem;
+  overflow-y: auto;
+}
+
+:global(body.dark-mode) :local(.modal) {
+  --modal-bg: #2a2a2a;
+}
+:global(body.dark-mode) :local(.header) {
+  border-bottom-color: #444;
+}
+:global(body.dark-mode) :local(.title),
+:global(body.dark-mode) :local(.closeBtn) {
+  color: #ddd;
+}

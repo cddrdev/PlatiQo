@@ -1,0 +1,52 @@
+.userInfo {
+  text-align: center;
+}
+
+.userName {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  color: #ff8a00;
+  font-weight: 600;
+}
+
+.contactInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.infoItem {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-size: 1rem;
+  color: #555;
+}
+
+.infoItem i {
+  width: 16px;
+  text-align: center;
+  color: #ff8a00;
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+:global(body.dark-mode) .userName,
+:global(body.dark-mode) .infoItem {
+  color: inherit;
+}
+
+:global(body.dark-mode) .infoItem i {
+  color: #ffffff;
+}

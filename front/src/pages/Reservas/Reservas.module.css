@@ -1,0 +1,211 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: #ffffff;
+  transition: background-color 0.3s ease;
+}
+
+.title {
+  font-size: 2.25rem;
+  text-align: center;
+  margin: 2rem 0 1rem;
+  color: #333333;
+  transition: color 0.3s ease;
+}
+
+.error {
+  color: #c62828;
+  background-color: #fdecea;
+  border: 1px solid #f5c6cb;
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.success {
+  color: #2e7d32;
+  background-color: #e8f5e9;
+  border: 1px solid #c8e6c9;
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.card {
+  background-color: #ffffff;
+  max-width: 480px;
+  margin: 0 auto 2rem;
+  padding: 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.05);
+  transition: background-color 0.3s, box-shadow 0.3s;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+}
+
+.field label {
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+  color: #444444;
+  transition: color 0.3s;
+}
+
+.required {
+  color: #d62828;
+  margin-left: 0.125rem;
+}
+
+.input,
+.textarea {
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  border: 1px solid #cccccc;
+  border-radius: 0.5rem;
+  background-color: #fafafa;
+  color: #333333;
+  transition: border-color 0.3s ease, background-color 0.3s ease,
+    color 0.3s ease;
+}
+
+.input:focus,
+.textarea:focus {
+  outline: none;
+  border-color: #ff8a00;
+}
+
+.submitBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(90deg, #ff8a00 0%, #ff69b4 100%);
+  color: #ffffff;
+  border: none;
+  border-radius: 0.75rem;
+  padding: 0.75rem 1.5rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  align-self: center;
+  transition: background 0.3s ease, box-shadow 0.3s ease, transform 0.2s ease;
+  box-shadow: 0 4px 10px rgba(255, 105, 180, 0.4);
+}
+
+.submitBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(255, 105, 180, 0.5);
+}
+
+.submitBtn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+:global(body.dark-mode) .page {
+  background-color: #121212;
+}
+
+:global(body.dark-mode) .title {
+  color: #eeeeee;
+}
+
+:global(body.dark-mode) .card {
+  background-color: #1f1f1f;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.6);
+}
+
+:global(body.dark-mode) .error {
+  color: #ff8a80;
+  background-color: #3a1f1f;
+  border-color: #5c2c2c;
+}
+
+:global(body.dark-mode) .success {
+  color: #81c784;
+  background-color: #1f3a1f;
+  border-color: #2c5c2c;
+}
+
+:global(body.dark-mode) .field label {
+  color: #cccccc;
+}
+
+:global(body.dark-mode) .input,
+:global(body.dark-mode) .textarea {
+  background-color: #282828;
+  color: #eeeeee;
+  border-color: #444444;
+}
+
+:global(body.dark-mode) .input:focus,
+:global(body.dark-mode) .textarea:focus {
+  border-color: #ff69b4;
+}
+
+:global(body.dark-mode) .submitBtn {
+  background: linear-gradient(90deg, #6c42f5 0%, #ff69b4 100%);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.6);
+}
+
+:global(body.dark-mode) .submitBtn:hover {
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.8);
+  transform: translateY(-2px);
+}
+
+@media (max-width: 600px) {
+  .card {
+    margin: 0 1rem 2rem;
+    padding: 1.5rem;
+  }
+  .title {
+    font-size: 2rem;
+  }
+  .submitBtn {
+    width: 100%;
+  }
+}
+
+.disponibilidadContainer {
+  margin-bottom: 1rem;
+  padding: 0.75rem;
+  background-color: #f9f9f9;
+  border-radius: 0.5rem;
+  border: 1px solid #ddd;
+}
+
+:global(body.dark-mode) .disponibilidadContainer {
+  margin-bottom: 1rem;
+  padding: 0.75rem;
+  background-color: #3b3b3b;
+  border-radius: 0.5rem;
+  border: 1px solid #777777;
+  color: rgb(255, 255, 255);
+}
+
+.labelDisponibilidad {
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  display: block;
+}
+
+.listaDisponibilidad {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.itemDisponibilidad {
+  margin: 0.25rem 0;
+  font-size: 0.9rem;
+}

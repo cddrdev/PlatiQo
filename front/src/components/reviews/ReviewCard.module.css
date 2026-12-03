@@ -1,0 +1,65 @@
+.card {
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+  transition: background 0.3s, box-shadow 0.3s, transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.text {
+  font-size: 1rem;
+  margin-bottom: 0.75rem;
+  color: #555;
+  overflow-wrap: anywhere;
+  word-break: break-all;
+}
+
+.author {
+  display: block;
+  font-size: 0.875rem;
+  margin-bottom: 0.5rem;
+  color: #888;
+}
+
+.stars {
+  display: inline-block;
+  font-size: 1.5rem;
+  background: linear-gradient(45deg, #ff8a00, #ff69b4);
+  background-size: 200%;
+  background-position: 0%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  transition: background-position 0.5s ease-in-out;
+}
+
+.stars:hover {
+  background-position: 100%;
+}
+
+:global(body.dark-mode) .card {
+  background: #2a2a2a;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+}
+
+:global(body.dark-mode) .text {
+  color: #ccc;
+}
+
+:global(body.dark-mode) .author {
+  color: #aaa;
+}
+
+:global(body.dark-mode) .stars {
+  background: linear-gradient(45deg, #6c42f5, #ff69b4);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}

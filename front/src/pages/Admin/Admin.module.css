@@ -1,0 +1,108 @@
+.admin {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.nav {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 0.8rem;
+  margin-bottom: 1.5rem;
+}
+
+.btnNav {
+  padding: 0.8rem 1rem;
+  border: none;
+  background: #ddd;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-align: center;
+  white-space: nowrap;
+  min-height: 44px;
+}
+
+.btnNav:hover {
+  background: #ccc;
+  transform: translateY(-1px);
+}
+
+.btnNav.active {
+  background: #ff8a00;
+  color: #fff;
+  box-shadow: 0 2px 8px rgba(255, 138, 0, 0.3);
+}
+
+.content {
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+@media (max-width: 768px) {
+  .admin {
+    margin: 1rem auto;
+    padding: 0 0.5rem;
+  }
+
+  .nav {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.6rem;
+  }
+
+  .btnNav {
+    padding: 0.7rem 0.5rem;
+    font-size: 0.85rem;
+  }
+
+  .content {
+    padding: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .nav {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+  }
+
+  .btnNav {
+    padding: 0.8rem;
+    font-size: 0.9rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .nav {
+    grid-template-columns: repeat(7, 1fr);
+    gap: 1rem;
+  }
+
+  .btnNav {
+    padding: 0.8rem 1.2rem;
+  }
+}
+
+:global(body.dark-mode) :local(.content) {
+  background: #222;
+  color: #e0e0e0;
+}
+
+:global(body.dark-mode) :local(.btnNav) {
+  background: #444;
+  color: #e0e0e0;
+}
+
+:global(body.dark-mode) :local(.btnNav):hover {
+  background: #555;
+}
+
+:global(body.dark-mode) :local(.btnNav.active) {
+  background: #138496;
+  color: #fff;
+  box-shadow: 0 2px 8px rgba(19, 132, 150, 0.3);
+}
